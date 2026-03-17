@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "DotNet_Starter_Template.Controllers.MonetizedDemoController",
+    "Method": "GetData",
+    "RelativePath": "api/monetized/data",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

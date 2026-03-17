@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdullah Arshad\\OneDrive\\Desktop\\DotNet-Starter-Template\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3CEDB5-6A62-4828-A130-42961CD9C58F}|DotNet Starter Template\\DotNet Starter Template.csproj|c:\\users\\abdullah arshad\\onedrive\\desktop\\dotnet-starter-template\\dotnet starter template\\controllers\\monetizeddemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C3CEDB5-6A62-4828-A130-42961CD9C58F}|DotNet Starter Template\\DotNet Starter Template.csproj|solutionrelative:dotnet starter template\\controllers\\monetizeddemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MonetizedDemoController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdullah Arshad\\OneDrive\\Desktop\\DotNet-Starter-Template\\DotNet Starter Template\\Controllers\\MonetizedDemoController.cs",
+              "RelativeDocumentMoniker": "DotNet Starter Template\\Controllers\\MonetizedDemoController.cs",
+              "ToolTip": "C:\\Users\\Abdullah Arshad\\OneDrive\\Desktop\\DotNet-Starter-Template\\DotNet Starter Template\\Controllers\\MonetizedDemoController.cs",
+              "RelativeToolTip": "DotNet Starter Template\\Controllers\\MonetizedDemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:37:07.066Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
